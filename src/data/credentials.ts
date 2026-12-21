@@ -127,14 +127,25 @@ export const credentials: Credential[] = [
     code: "M-05",
     kind: "module",
     title: "GenAI Deployment and Capstone",
-    status: "pending",
+    status: "issued",
+    issuedOn: "2026-11",
+    period: { start: "2026-11-16", end: "2026-11-27" },
+    document: "/opencerts/m05.opencert",
+    skills: ["LangGraph", "LangChain", "OpenAI", "Streamlit", "Tavily", "RAG"],
+    abstract:
+      "The fifth and final module of NTU’s Advanced Professional Certificate in AI Engineering, focused on building and deploying generative AI applications. Hands-on work centred on agent workflows with LangGraph and LangChain, OpenAI models, web search with Tavily and retrieval-augmented generation (RAG), and Streamlit front ends, culminating in a team capstone project.",
   },
   {
     id: "award",
     code: "AWARD",
     kind: "award",
     title: "Advanced Professional Certificate in AI Engineering",
-    status: "pending",
+    status: "issued",
+    issuedOn: "2026-11",
+    period: { start: "2026-09-01", end: "2026-11-27" },
+    document: "/opencerts/award.opencert",
+    abstract:
+      "Completion of NTU PACE’s Advanced Professional Certificate in AI Engineering, a programme running from September to November 2026. Five modules covered AI and software engineering fundamentals, frontend and backend development, DevSecOps, and GenAI deployment, ending in a team capstone.",
   },
 ];
 
